@@ -1,16 +1,17 @@
-## Hi there 👋
+Hi, I'm "Professor" 👋🏽
 
-<!--
-**synbernet/synbernet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Web Developer | 🤖 AI Automation | 🔐 Cybersecurity
 
-Here are some ideas to get you started:
+I'm a technology enthusiast and entrepreneur building digital solutions while exploring software development, Linux, networking, and AI agents.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Currently Exploring
+
+Web Development & Python
+AI Agents & Automation
+Linux & Cybersecurity
+Networking & System Administration
+🚀 Building
+
+Synbernetix — Digital solutions through web development, AI automation, and cybersecurity.
+
+«Learn. Build. Secure. Automate.»
